@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/board.tsx","./src/components/gameovermodal.tsx","./src/components/piecepreview.tsx","./src/components/rulesmodal.tsx","./src/components/urnpanel.tsx","./src/game/ai.ts","./src/game/engine.test.ts","./src/game/engine.ts","./src/game/sound.ts","./src/game/tetrominoes.ts","./src/game/types.ts"],"version":"5.9.3"}

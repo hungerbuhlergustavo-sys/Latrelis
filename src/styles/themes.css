@@ -1,0 +1,138 @@
+/* ==========================================================================
+   LATRELIS — Temas: Madeira Artesanal (wood) & Minimalista Moderno (minimal)
+   ========================================================================== */
+
+:root,
+[data-theme='wood'] {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  /* Superfície da mesa / página */
+  --bg-page: #ece4d6;
+  --bg-page-accent: radial-gradient(circle at 20% 15%, rgba(255, 250, 240, 0.7), transparent 55%),
+    radial-gradient(circle at 85% 85%, rgba(196, 154, 102, 0.22), transparent 55%);
+  --bg-card: #f7f2e8;
+  --bg-card-subtle: #efe7d8;
+  --border-card: #d6c5ab;
+  --shadow-card: 0 10px 28px rgba(68, 44, 20, 0.1), 0 2px 6px rgba(68, 44, 20, 0.06);
+
+  /* Tipografia */
+  --text-primary: #3b2616;
+  --text-secondary: #6e5239;
+  --text-muted: #93785d;
+
+  /* Acentos */
+  --accent-primary: #9c4a2d;
+  --accent-primary-hover: #7f3820;
+  --accent-primary-text: #fffaf3;
+  --accent-p1: #9b5c22;
+  --accent-p1-soft: rgba(186, 127, 51, 0.22);
+  --accent-p2: #6b533b;
+  --accent-p2-soft: rgba(139, 108, 76, 0.18);
+
+  /* Moldura do tabuleiro (madeira compensada + cola + selagem) */
+  --frame-bg: linear-gradient(145deg, #dcc29f 0%, #c7a67d 50%, #b48f64 100%);
+  --frame-border: #8f6b43;
+  --frame-inner-shadow: inset 0 3px 8px rgba(54, 33, 14, 0.35), inset 0 -2px 5px rgba(255, 244, 224, 0.35);
+  --frame-outer-shadow: 0 18px 42px rgba(56, 34, 15, 0.28), 0 4px 12px rgba(56, 34, 15, 0.16);
+
+  /* Territórios no tabuleiro 8x8 (inspirado na foto CNC + stain) */
+  --cell-p2-bg: #e1caa8;
+  --cell-p2-alt: #dbc29d;
+  --cell-p1-bg: #cca05b;
+  --cell-p1-alt: #c59852;
+  --cell-groove: rgba(84, 52, 23, 0.32);
+  --midline-color: #5c3818;
+
+  /* Peças de madeira compensada selada */
+  --piece-I: #c8966b;
+  --piece-O: #be8a5e;
+  --piece-T: #c49266;
+  --piece-L: #b88459;
+  --piece-S: #cc9b70;
+  --piece-border: #7a4f2c;
+  --piece-inner-light: rgba(255, 240, 218, 0.45);
+  --piece-inner-dark: rgba(74, 42, 16, 0.32);
+  --piece-grain: repeating-linear-gradient(
+    94deg,
+    rgba(110, 64, 28, 0.06) 0px,
+    rgba(110, 64, 28, 0.06) 2px,
+    transparent 2px,
+    transparent 7px
+  );
+
+  /* Ghost / Preview */
+  --ghost-valid-bg: rgba(46, 125, 74, 0.46);
+  --ghost-valid-border: #1f6b3a;
+  --ghost-invalid-bg: rgba(196, 54, 44, 0.44);
+  --ghost-invalid-border: #9e221b;
+
+  /* Buracos destacados */
+  --hole-mark-bg: rgba(92, 56, 24, 0.16);
+  --hole-mark-border: rgba(92, 56, 24, 0.55);
+  --dead-hole-dot: rgba(156, 74, 45, 0.55);
+}
+
+[data-theme='minimal'] {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  /* Superfície limpa */
+  --bg-page: #f3f5f8;
+  --bg-page-accent: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.07), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(234, 88, 12, 0.07), transparent 45%);
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f1f4f8;
+  --border-card: #dde3ec;
+  --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+
+  /* Tipografia */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+
+  /* Acentos */
+  --accent-primary: #1e293b;
+  --accent-primary-hover: #0f172a;
+  --accent-primary-text: #ffffff;
+  --accent-p1: #d95d39;
+  --accent-p1-soft: rgba(217, 93, 57, 0.13);
+  --accent-p2: #3b6ea5;
+  --accent-p2-soft: rgba(59, 110, 165, 0.13);
+
+  /* Moldura minimalista */
+  --frame-bg: #ffffff;
+  --frame-border: #cbd5e1;
+  --frame-inner-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
+  --frame-outer-shadow: 0 16px 36px rgba(15, 23, 42, 0.09), 0 2px 8px rgba(15, 23, 42, 0.05);
+
+  /* Territórios no tabuleiro 8x8 */
+  --cell-p2-bg: #eef4fb;
+  --cell-p2-alt: #e6eff9;
+  --cell-p1-bg: #fdf2ed;
+  --cell-p1-alt: #faeae2;
+  --cell-groove: rgba(15, 23, 42, 0.1);
+  --midline-color: #334155;
+
+  /* Peças geométricas sóbrias */
+  --piece-I: #334155;
+  --piece-O: #475569;
+  --piece-T: #3b6ea5;
+  --piece-L: #d95d39;
+  --piece-S: #2a8a78;
+  --piece-border: rgba(15, 23, 42, 0.35);
+  --piece-inner-light: rgba(255, 255, 255, 0.25);
+  --piece-inner-dark: rgba(15, 23, 42, 0.2);
+  --piece-grain: none;
+
+  /* Ghost / Preview */
+  --ghost-valid-bg: rgba(16, 185, 129, 0.35);
+  --ghost-valid-border: #059669;
+  --ghost-invalid-bg: rgba(239, 68, 68, 0.35);
+  --ghost-invalid-border: #dc2626;
+
+  /* Buracos destacados */
+  --hole-mark-bg: rgba(15, 23, 42, 0.08);
+  --hole-mark-border: rgba(15, 23, 42, 0.35);
+  --dead-hole-dot: rgba(217, 93, 57, 0.6);
+}
